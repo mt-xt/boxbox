@@ -1,0 +1,8 @@
+# cv / pose detection
+opencv-python
+ultralytics
+
+# ml
+scikit-learn
+numpy
+pandas
